@@ -1,0 +1,62 @@
+{
+  "name": "awesome-gaussian-skills",
+  "version": "0.9.12",
+  "description": "3D Gaussian Splatting research skill library for AGH: 18 playbooks covering method comparison, paper reading and writing, experiment planning, training debugging, code review, compression and deployment, CAD/mesh/NeRF migration, patent drafting, spatial reasoning, and multi-agent design.",
+  "license": "Apache-2.0",
+  "type": "module",
+  "exports": "./index.mjs",
+  "main": "./index.mjs",
+  "author": "jaccen",
+  "homepage": "https://jaccen.github.io/Awesome-Gaussian-Skills/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jaccen/Awesome-Gaussian-Skills.git"
+  },
+  "keywords": [
+    "agh-plugin",
+    "3d-gaussian-splatting",
+    "3dgs",
+    "gaussian-splatting",
+    "nerf",
+    "computer-graphics",
+    "research",
+    "skills"
+  ],
+  "files": [
+    "index.mjs",
+    "skills",
+    "references",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "agh": ">=0.1.0 <0.2.0",
+    "node": ">=18.0.0"
+  },
+  "agnes": {
+    "plugins": [
+      {
+        "export": "main",
+        "apiRange": "^5.0.0",
+        "inject": [
+          "skills"
+        ],
+        "metadata": {
+          "displayName": "Awesome Gaussian Skills",
+          "summary": "18 个 3D Gaussian Splatting 科研技能：方法对比、论文读写、实验设计、训练调试、代码审查、压缩部署与专利撰写。",
+          "description": "将 3DGS 研究目录中的 18 个 SKILL.md 剧本与共享参考知识库注册为 AGH 技能，按任务阶段按需加载。",
+          "locales": {
+            "zh-CN": {
+              "displayName": "Awesome Gaussian Skills",
+              "summary": "18 个 3D Gaussian Splatting 科研技能：方法对比、论文读写、实验设计、训练调试、代码审查、压缩部署与专利撰写。",
+              "description": "将 3DGS 研究目录中的 18 个 SKILL.md 剧本与共享参考知识库注册为 AGH 技能，按任务阶段按需加载。"
+            }
+          }
+        }
+      }
+    ],
+    "provides": [
+      "skills"
+    ]
+  }
+}
