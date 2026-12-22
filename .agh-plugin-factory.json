@@ -1,0 +1,8 @@
+{
+  "managedBy": "agh-plugin-factory",
+  "phase": "initializing",
+  "packageName": "awesome-gaussian-skills",
+  "canonicalId": "npm:awesome-gaussian-skills@0.9.12",
+  "sourceDigest": "sha256:23601a066cb49f0653f88d2d01ad8ee9796dc7b0b05f258c247012779868fa24",
+  "candidateDigest": "sha256:df9a73d1a61b21bf1e411d8647b1dfc57cf4a256155f3ca3c37dd331fcef8523"
+}
